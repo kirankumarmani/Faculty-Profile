@@ -617,7 +617,8 @@ const SITE = {
       "type": "list",
       "title": "Countries visited",
       "items": [
-        "<b>Singapore (2019)</b>"
+        "<b>Singapore (2019)</b>",
+          "<b>Malaysia (2019)</b>",
       ],
       "id": "countries",
       "ordered": false
