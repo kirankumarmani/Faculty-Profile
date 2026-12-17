@@ -76,7 +76,7 @@ input { font: inherit; padding: 8px 14px; border: 1px solid var(--line); border-
 #contact p + p { margin-top: 16px; }
 footer { background: #091730; color: #9fb0cc; text-align: center; padding: 22px; font-size: .85rem; }
 
-@media (max-width: 960px) {
+@media (max-width: 1180px) {
   .menu { display: block; }
   nav { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; background: var(--navy); padding: 8px 18px 16px; }
   nav.open { display: flex; }

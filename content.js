@@ -4,10 +4,10 @@ const SITE = {
   "title": "Dean, Advance Academic Center, and Associate Professor",
   "department": "Department of Data Science",
   "university": "Gokaraju Rangaraju Institute of Engineering and Technology (GRIET), Hyderabad",
-  "tagline": "Researching Wireless Sensor Networks, IoT and Machine Learning.",
+  "tagline": "AI researcher and educator working in Generative AI, Computer Vision and Wireless Sensor Networks.",
   "photo": "photo.jpg",
   "cv": "",
-  "email": "mamidi.kirankumar09@gmail.com",
+  "email": "kirankumarmamidi99@gmail.com",
   "office": "GRIET, Hyderabad, Telangana",
   "officeHours": "",
   "links": [
@@ -18,7 +18,8 @@ const SITE = {
   ],
   "about": [
     "I am Dean of the Advance Academic Center and Associate Professor of Data Science at GRIET, Hyderabad. I received my Ph.D. in Computer Science and Engineering from JNTU Hyderabad in 2021, with research on localization in Wireless Sensor Networks.",
-    "My interests include Wireless Sensor Networks, IoT, Machine Learning, Deep Learning, Explainable AI, Graph Neural Networks, Data Mining, Cloud Computing, Quantum Computing and Operating Systems."
+    "My work covers WSN localization, applied Machine Learning, Computer Vision, Generative AI and time series forecasting. I supervise 15+ applied projects and have guided student authors to 8+ conference presentations.",
+    "Languages: English, Telugu and Hindi."
   ],
   "research": [
     {
@@ -26,8 +27,12 @@ const SITE = {
       "text": "Area-based localization using angle of arrival and received signal strength. Ph.D. work under a Government of Telangana Centre of Excellence project on disaster management."
     },
     {
-      "title": "AI and Machine Learning",
-      "text": "Explainable graph neural networks for autism classification, motion anomaly detection from wearable sensors, and deep learning applications."
+      "title": "Generative AI and Vision",
+      "text": "Generative AI, vision language models, NLP and computer vision, including video summarization."
+    },
+    {
+      "title": "Applied Machine Learning",
+      "text": "Graph neural networks, time series forecasting and deep learning for medical and industry problems."
     },
     {
       "title": "Internet of Things",
@@ -101,10 +106,10 @@ const SITE = {
       "url": ""
     },
     {
-      "year": "2025",
+      "year": "2026",
       "title": "An Effective AI-Driven Prompting Approach for Video Summarization System using FLAN-T5 Model",
       "authors": "Ravuri Praneeth Shankar, Mamidi Kiran Kumar, Pinnam Sai Mithun Raj, Prasad Chetti",
-      "venue": "ANTIC-2025, ABV-IIITM Gwalior (Springer)",
+      "venue": "Book chapter, Springer (presented at ANTIC-2025)",
       "url": ""
     },
     {
@@ -270,10 +275,14 @@ const SITE = {
     },
     {
       "when": "2026",
-      "what": "Patent published (India), contributor: System and Method for Distributed Cloud Storage using Decentralized Data Processing and Machine Learning"
+      "what": "Patent published (India), contributor: System and Method for Distributed Cloud Storage using Decentralized Data Processing and Machine Learning (Publication No. 08/2026, 20 February 2026)"
     }
   ],
   "teaching": [
+    {
+      "title": "Course design and training",
+      "text": "Designed and trained 21 technical courses, with curriculum linking academic theory to industry practice. Technical training at JNTUH (2011-2014) using Python, Java and R."
+    },
     {
       "title": "Data and AI",
       "text": "Artificial Intelligence, Machine Learning with R, Big Data Analytics, Data Mining and Analytics, Computational Statistics, Python Programming."
@@ -294,7 +303,7 @@ const SITE = {
     },
     {
       "when": "2011",
-      "what": "M.Tech, Computer Science and Engineering, Kakatiya Institute of Technology and Science, Warangal"
+      "what": "M.Tech, Software Engineering, KITS, Kakatiya University, Warangal"
     },
     {
       "when": "2009",
@@ -411,6 +420,62 @@ const SITE = {
     {
       "value": "14+",
       "label": "Years in teaching and research"
+    }
+  ],
+  "applied": [
+    {
+      "title": "Diabetic Retinopathy to Glucose Mapping",
+      "text": "Reverse engineering with CNN regression. MAE of 12 mg/dL from retinal images."
+    },
+    {
+      "title": "Brain Tumor Prediction",
+      "text": "Graph neural networks that outperformed baseline CNNs on multimodal MRI data."
+    },
+    {
+      "title": "Stock Market Forecasting",
+      "text": "Temporal convolutional networks with 12% higher directional accuracy than LSTM."
+    },
+    {
+      "title": "Market Demand Forecasting",
+      "text": "Monte Carlo simulation giving probabilistic demand bands for inventory planning."
+    },
+    {
+      "title": "Smart Interaction Unit",
+      "text": "Voice assistant using GenAI, speech-to-text and an LLM. Prototype deployed in the campus smart lab."
+    },
+    {
+      "title": "Video Summarization using VLMs",
+      "text": "Prompt engineering with vision language models. 40% less video storage while preserving key events."
+    },
+    {
+      "title": "Other supervised projects",
+      "text": "Face age prediction, smart attendance, lifestyle impact on face aging, smart tourism, career placement and early disease prediction."
+    }
+  ],
+  "skills": [
+    {
+      "title": "Programming",
+      "text": "Core and Advanced Python, Core Java, R"
+    },
+    {
+      "title": "AI and ML",
+      "text": "Generative AI, VLMs, GNNs, Computer Vision, NLP"
+    },
+    {
+      "title": "Tools",
+      "text": "Jupyter, Spyder, PyCharm, Google Colab, RStudio, Eclipse, VS Code, Git, GitHub"
+    },
+    {
+      "title": "Domains",
+      "text": "Modern web apps, IT project management, smart city, medical industry"
+    },
+    {
+      "title": "Project Management",
+      "text": "Agile, SDLC, risk management, stakeholder communication"
+    },
+    {
+      "title": "Certifications",
+      "text": "Infosys Springboard Project Drona 2025: Generative AI, AI, Machine Learning, Python, Data Science, Smart Skills"
     }
   ]
 };

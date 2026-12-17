@@ -32,7 +32,9 @@ const sections = [
   ["about", "About", "About", has(s.about), () => `<div class="prose">${s.about.map(p => `<p>${esc(p)}</p>`).join("")}</div>`],
   ["research", "Research", "Research areas", has(s.research), () => cards(s.research)],
   ["publications", "Publications", "Publications", papers.length, publications],
-  ["projects", "Projects", "Projects & patent", has(s.projects), () => timeline(s.projects)],
+  ["applied", "AI Projects", "Applied AI projects", has(s.applied), () => cards(s.applied)],
+  ["skills", "Skills", "Skills & certifications", has(s.skills), () => cards(s.skills)],
+  ["projects", "Consultancy", "Consultancy & patent", has(s.projects), () => timeline(s.projects)],
   ["teaching", "Teaching", "Teaching", has(s.teaching), () => cards(s.teaching)],
   ["experience", "Experience", "Experience & education", has(s.experience) || has(s.education), () =>
     `<div class="two"><div><h3>Experience</h3>${timeline(s.experience || [])}</div><div><h3>Education</h3>${timeline(s.education || [])}</div></div>`],
