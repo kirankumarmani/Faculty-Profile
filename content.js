@@ -4,478 +4,832 @@ const SITE = {
   "title": "Dean, Advance Academic Center, and Associate Professor",
   "department": "Department of Data Science",
   "university": "Gokaraju Rangaraju Institute of Engineering and Technology (GRIET), Hyderabad",
-  "tagline": "AI researcher and educator working in Generative AI, Computer Vision and Wireless Sensor Networks.",
   "photo": "photo.jpg",
   "cv": "",
   "email": "kirankumarmamidi99@gmail.com",
-  "office": "GRIET, Hyderabad, Telangana",
-  "officeHours": "",
   "links": [
     {
       "label": "Google Scholar",
       "url": "https://scholar.google.co.in/citations?user=QRWnpIIAAAAJ&hl=en"
     }
   ],
-  "about": [
-    "I am Dean of the Advance Academic Center and Associate Professor of Data Science at GRIET, Hyderabad. I received my Ph.D. in Computer Science and Engineering from JNTU Hyderabad in 2021, with research on localization in Wireless Sensor Networks.",
-    "My work covers WSN localization, applied Machine Learning, Computer Vision, Generative AI and time series forecasting. I supervise 15+ applied projects and have guided student authors to 8+ conference presentations.",
-    "Languages: English, Telugu and Hindi."
+  "menu": [
+    [
+      "Home",
+      "home"
+    ],
+    [
+      "Research",
+      [
+        [
+          "Research Areas",
+          "research"
+        ],
+        [
+          "Doctoral Thesis",
+          "thesis"
+        ],
+        [
+          "Guidance Summary",
+          "supervision"
+        ]
+      ]
+    ],
+    [
+      "Publications",
+      [
+        [
+          "Book Chapters",
+          "chapters"
+        ],
+        [
+          "Journals",
+          "journals"
+        ],
+        [
+          "Conferences",
+          "conferences"
+        ],
+        [
+          "Patents",
+          "patents"
+        ]
+      ]
+    ],
+    [
+      "Projects",
+      [
+        [
+          "Consultancy",
+          "consultancy"
+        ],
+        [
+          "Applied AI",
+          "projects"
+        ]
+      ]
+    ],
+    [
+      "Experience",
+      [
+        [
+          "Education",
+          "education"
+        ],
+        [
+          "Academic",
+          "employment"
+        ],
+        [
+          "Teaching",
+          "teaching"
+        ],
+        [
+          "Administrative",
+          "administration"
+        ]
+      ]
+    ],
+    [
+      "Services",
+      [
+        [
+          "Professional Bodies",
+          "memberships"
+        ],
+        [
+          "Awards",
+          "awards"
+        ],
+        [
+          "Committees",
+          "committees"
+        ],
+        [
+          "Invited Talks",
+          "talks"
+        ],
+        [
+          "Workshops",
+          "conducted"
+        ]
+      ]
+    ]
   ],
-  "research": [
-    {
-      "title": "Wireless Sensor Networks",
-      "text": "Area-based localization using angle of arrival and received signal strength. Ph.D. work under a Government of Telangana Centre of Excellence project on disaster management."
-    },
-    {
-      "title": "Generative AI and Vision",
-      "text": "Generative AI, vision language models, NLP and computer vision, including video summarization."
-    },
-    {
-      "title": "Applied Machine Learning",
-      "text": "Graph neural networks, time series forecasting and deep learning for medical and industry problems."
-    },
-    {
-      "title": "Internet of Things",
-      "text": "IoT systems such as animal detection, drip irrigation and network attack classification."
-    }
-  ],
-  "journals": [
-    {
-      "year": "2026",
-      "title": "Interpretable rehabilitation-oriented motion anomaly detection using wearable sensor data",
-      "authors": "Kumar Dorthi, Kiran Kumar Mamidi, Ravi Kanth Kotha, Neelima Bayyapu",
-      "venue": "Scientific Reports (in press)",
-      "url": "https://doi.org/10.1038/s41598-026-67316-0"
-    },
-    {
-      "year": "2024",
-      "title": "Investigation of cyber attacks using post-installation app detection method",
-      "authors": "Kiran Kumar Mamidi, Kireet Muppavaram, Karuna Gotlur, Sudeepthi Govathoti, Khristina Maksudovna Vafaeva, Anil Kumar Saxena, Ammar Hameed Shnain",
-      "venue": "Cogent Engineering 11(1), 2411859",
-      "url": "https://doi.org/10.1080/23311916.2024.2411859"
-    },
-    {
-      "year": "2023",
-      "title": "Investigation of Omnidirectional Vision and Privacy Protection in Omnidirectional Cameras",
-      "authors": "Kireet Muppavaram, Aparna Shivampeta, Sudeepthi Govathoti, Deepthi Kamidi, Kiran Kumar Mamidi, Manyam Thaile",
-      "venue": "SSRG Int. J. of Electronics and Communication Engineering 10(5), 105-116",
-      "url": "https://doi.org/10.14445/23488549/IJECE-V10I5P110"
-    },
-    {
-      "year": "2019",
-      "title": "BDALT: Bilateration and Double Anchor-based Localization Technique for Wireless Sensor Networks using Angle of Arrival (AoA) and Received Signal Strength (RSS): A Hybrid Approach",
-      "authors": "Mamidi Kiran Kumar, V. Kamakshi Prasad",
-      "venue": "Int. J. Engineering and Advanced Technology 8(6), 4126-4135",
-      "url": ""
-    },
-    {
-      "year": "2019",
-      "title": "DALT: Double Anchor-Based Localization Technique for Wireless Sensor Networks Using RSS and AoA Measures",
-      "authors": "Mamidi Kiran Kumar, V. Kamakshi Prasad",
-      "venue": "Int. J. Innovative Technology and Exploring Engineering 8(10), 1862-1869",
-      "url": ""
-    },
-    {
-      "year": "2017",
-      "title": "Index-based Localization Technique for Ad Hoc Sensor Networks",
-      "authors": "Mamidi Kiran Kumar, V. Kamakshi Prasad",
-      "venue": "Int. J. Innovations & Advancement in Computer Science 6(7), 109-119",
-      "url": ""
-    },
-    {
-      "year": "2017",
-      "title": "A New Framework for Effective Processing of WSN Application Generated Big Data",
-      "authors": "Mamidi Kiran Kumar, V. Kamakshi Prasad",
-      "venue": "Int. J. Engineering Technology Science and Research 4(7), 240-245",
-      "url": ""
-    },
-    {
-      "year": "2015",
-      "title": "A survey on driver behavior and prediction models",
-      "authors": "Mamidi Kiran Kumar, V. Kamakshi Prasad",
-      "venue": "Int. J. Computer Science and Information Technologies 6(4), 3328-3333",
-      "url": ""
-    }
-  ],
-  "conferences": [
-    {
-      "year": "2026",
-      "title": "Explainable Graph Neural Network for Autism Classification: A Comparative Analysis of Connectivity Patterns",
-      "authors": "Samyuktha Pola, Venkata Mallikharjuna Rao, Mamidi Kiran Kumar, Prasad Chetti",
-      "venue": "Int. Conf. on Computational Intelligence, Data Science, and Digital Transformations (Springer)",
-      "url": ""
-    },
-    {
-      "year": "2026",
-      "title": "An Effective AI-Driven Prompting Approach for Video Summarization System using FLAN-T5 Model",
-      "authors": "Ravuri Praneeth Shankar, Mamidi Kiran Kumar, Pinnam Sai Mithun Raj, Prasad Chetti",
-      "venue": "Book chapter, Springer (presented at ANTIC-2025)",
-      "url": ""
-    },
-    {
-      "year": "2025",
-      "title": "Deep transfer learning for diagnosis of brain tumor",
-      "authors": "S. Adepu, D.R. Vavilala, A. Geddhada, S.D. Pasunuru, M.K. Kumar, G. Anvesh, et al.",
-      "venue": "AIP Conference Proceedings 3361(1), 050063",
-      "url": ""
-    },
-    {
-      "year": "2025",
-      "title": "Leveraging environmental sustainability through intelligent learning-based waste sorting",
-      "authors": "G. Karthik, R. Sanu, B. Priya, R. Pemula, M.K. Kumar, S. Sandhya, et al.",
-      "venue": "AIP Conference Proceedings 3361(1), 050046",
-      "url": ""
-    },
-    {
-      "year": "2025",
-      "title": "Enhanced automated word formatter",
-      "authors": "M.K. Kumar, K. Kalyan, A. Aka, S.S. Raya, Y. Subbarayudu, M. Almusawi, et al.",
-      "venue": "AIP Conference Proceedings 3263(1), 150009",
-      "url": ""
-    },
-    {
-      "year": "2025",
-      "title": "Smart parking space detection system",
-      "authors": "M.K. Kumar, A.V. Jampana, S. Jageer, A.S.R. Attemela, L.V. Reddy, Z. Ajzan, et al.",
-      "venue": "AIP Conference Proceedings 3263(1), 140005",
-      "url": ""
-    },
-    {
-      "year": "2025",
-      "title": "Characterization of nanoparticle-reinforced ceramics: A TEM study",
-      "authors": "A. Jain, S.S. Sehgal, T. Gupta, R. Gera, M.K. Kumar",
-      "venue": "AIP Conference Proceedings 3157(1), 120068",
-      "url": ""
-    },
-    {
-      "year": "2025",
-      "title": "Parametric optimization for improved sheet metal forming analysis: FEA approach",
-      "authors": "N. Singh, S.K. Shah, K. Sharma, M.K. Kumar",
-      "venue": "AIP Conference Proceedings 3157(1), 130017",
-      "url": ""
-    },
-    {
-      "year": "2025",
-      "title": "Transformative role of private AI in secondary education",
-      "authors": "R.K. Lingamallu, K. Jangam, N.S.R. Banda, R. Darapogu, L. Kansal, et al.",
-      "venue": "AIP Conference Proceedings 3157(1), 020004",
-      "url": ""
-    },
-    {
-      "year": "2024",
-      "title": "Intelligent drip irrigation: Leveraging embedded systems and sensor networks for real-time monitoring and fault diagnosis",
-      "authors": "N. Kalidas, S. Goshteeswaran, M. Hussain, K.K. Mamidi, S.R. Kondaveeti",
-      "venue": "E3S Web of Conferences 564, 07009",
-      "url": ""
-    },
-    {
-      "year": "2024",
-      "title": "An analysis of the structural and thermal properties of the IC engine piston head with concave and convex shapes",
-      "authors": "A.K.K. Athithan, K. Sivalingam, P.N. Reddy, K.K. Mamidi, M.M. Hassan",
-      "venue": "E3S Web of Conferences 564, 11009",
-      "url": ""
-    },
-    {
-      "year": "2024",
-      "title": "Advancing Aluminum-Based Composite Manufacturing: Leveraging TiO2 Reinforcement through Stir Casting Technique",
-      "authors": "M. Hussein, R. Gundlapalle, M.K. Kumar, S. Lakhanpal, A.K. Parashar, et al.",
-      "venue": "E3S Web of Conferences 507, 01042",
-      "url": ""
-    },
-    {
-      "year": "2024",
-      "title": "Comparative Study Probabilistic Seismic Risk Assessment for Regular and Irregular RCC Buildings",
-      "authors": "P.K. Keer, G. Nijhawan, M.K. Kumar, S. Pahwa, R. Kalra, M.A. Al-Allak, et al.",
-      "venue": "E3S Web of Conferences 552, 01118",
-      "url": ""
-    },
-    {
-      "year": "2024",
-      "title": "An IoT-based animal detection system using an interdisciplinary approach",
-      "authors": "K.K. Mamidi, S.N. Valiveti, G.C. Vutukuri, A.K. Dhuda, H. Alabdeli, et al.",
-      "venue": "E3S Web of Conferences 507, 01041",
-      "url": ""
-    },
-    {
-      "year": "2023",
-      "title": "Automated Brain Tumour Classification using Deep Learning Technique",
-      "authors": "M. Kiran Kumar, D. Sree Naga Sreeja, Samiya Sadiq, D. Manisha, Abhishek Jain, Bhukya Madhu",
-      "venue": "15th Int. Conf. on Materials Processing and Characterization (ICMPC 2023)",
-      "url": ""
-    },
-    {
-      "year": "2023",
-      "title": "Automated Music Genre Classification through Deep Learning Techniques",
-      "authors": "Mamidi Kiran Kumar, K. Sujanasri, B. Neha, G. Akshara, Pinki Chugh, P. Haindavi",
-      "venue": "15th Int. Conf. on Materials Processing and Characterization (ICMPC 2023)",
-      "url": ""
-    },
-    {
-      "year": "2023",
-      "title": "Automatic Number Plate Detection for Motorcyclists Riding Without Helmet",
-      "authors": "Mamidi Kiran Kumar, Chidrala Sanjana, Farha Shireen, Dursheti Harichandana, Meera Sharma, M. Manasa",
-      "venue": "15th Int. Conf. on Materials Processing and Characterization (ICMPC 2023)",
-      "url": "https://www.e3s-conferences.org/articles/e3sconf/abs/2023/67/e3sconf_icmpc2023_01038/e3sconf_icmpc2023_01038.html"
-    },
-    {
-      "year": "2023",
-      "title": "Methods of Ensuring Information Security in BIM",
-      "authors": "Vafaeva Khristina Maksudovna, Gaevskaya Zlata Anatolyevna, Saurav Dixit, Bhivraj Suthar, Shivani Kampani, Mamidi Kiran Kumar, M. Shamila, Ginni Nijhawan, G. Venkata Sai Prasad",
-      "venue": "E3S Web of Conferences 430, 01190",
-      "url": ""
-    },
-    {
-      "year": "2023",
-      "title": "IoT Network Attack Severity Classification",
-      "authors": "Bhukya Madhu, Sanjib Kumar Nayak, Veerender Aerranagula, E. Srinath, Mamidi Kiran Kumar, Jitendra Kumar Gupta",
-      "venue": "E3S Web of Conferences 430, 01152",
-      "url": "https://www.e3s-conferences.org/articles/e3sconf/abs/2023/67/e3sconf_icmpc2023_01152/e3sconf_icmpc2023_01152.html"
-    },
-    {
-      "year": "2021",
-      "title": "TASLT: Triangular Area Segmentation based Localization Technique for Wireless Sensor Networks using RSSI and AoA Measures: A New Approach",
-      "authors": "Mamidi Kiran Kumar, V. Kamakshi Prasad",
-      "venue": "18th IEEE Int. Conf. on Mobile Ad Hoc and Smart Systems (MASS 2021)",
-      "url": ""
-    },
-    {
-      "year": "2020",
-      "title": "Integrated Wireless Sensor Technologies for Agriculture Crop Monitoring",
-      "authors": "Mamidi Kiran Kumar, Perumala Mukesh",
-      "venue": "National Conf. on Geospatial Technologies in Agriculture, ICAR-NAARM (poster)",
-      "url": ""
-    },
-    {
-      "year": "2019",
-      "title": "ALTAR: Area-based Localization Techniques using AoA and RSS measures for Wireless Sensor Networks",
-      "authors": "Mamidi Kiran Kumar, V. Kamakshi Prasad",
-      "venue": "3rd IEEE Int. Conf. on Contemporary Computing and Informatics (IC3I), Singapore, 160-168",
-      "url": ""
-    },
-    {
-      "year": "2014",
-      "title": "A New Computing System with Particle Communication and Optical Computing",
-      "authors": "Ch. Shilpa Chakra, Raghavendra Shankaramanchi, Mamidi Kiran Kumar, V. Kamakshi Prasad",
-      "venue": "1st Int. Conf. on Rough Sets and Knowledge Technologies (ICRSKT 2014), Elsevier, 100-103",
-      "url": ""
-    }
-  ],
-  "projects": [
-    {
-      "when": "2024-25",
-      "what": "Technical Consultant, Heat Trace Project, Thermopads"
-    },
-    {
-      "when": "2022-23",
-      "what": "Principal Investigator, web application for counting products produced by machinery, Ample Tech Pvt Ltd (Rs. 15 lakh)"
-    },
-    {
-      "when": "2021-22",
-      "what": "Co-Principal Investigator, defective part classification using machine learning, Ample Tech Pvt Ltd (Rs. 7.2 lakh)"
-    },
-    {
-      "when": "2026",
-      "what": "Patent published (India), contributor: System and Method for Distributed Cloud Storage using Decentralized Data Processing and Machine Learning (Publication No. 08/2026, 20 February 2026)"
-    }
-  ],
-  "teaching": [
-    {
-      "title": "Course design and training",
-      "text": "Designed and trained 21 technical courses, with curriculum linking academic theory to industry practice. Technical training at JNTUH (2011-2014) using Python, Java and R."
-    },
-    {
-      "title": "Data and AI",
-      "text": "Artificial Intelligence, Machine Learning with R, Big Data Analytics, Data Mining and Analytics, Computational Statistics, Python Programming."
-    },
-    {
-      "title": "Computer Science",
-      "text": "Software Engineering, IT Project Management, Industrial IoT, Modern Web Applications, Operating Systems, Algorithms, Network Security."
-    },
-    {
-      "title": "Postgraduate",
-      "text": "Cloud Computing, Social Networks and Data Analytics, Distributed Operating Systems."
-    }
-  ],
-  "education": [
-    {
-      "when": "2021",
-      "what": "Ph.D. (Full-Time), Computer Science and Engineering, JNTUH College of Engineering Hyderabad"
-    },
-    {
-      "when": "2011",
-      "what": "M.Tech, Software Engineering, KITS, Kakatiya University, Warangal"
-    },
-    {
-      "when": "2009",
-      "what": "B.Tech, Computer Science and Engineering, Mother Theressa College of Engineering and Technology (JNTUH)"
-    }
-  ],
-  "experience": [
-    {
-      "when": "2023 to present",
-      "what": "Dean, Advance Academic Center, GRIET"
-    },
-    {
-      "when": "2022 to present",
-      "what": "Associate Professor, Data Science, GRIET"
-    },
-    {
-      "when": "2022-23",
-      "what": "In-charge Head, Department of AIML Engineering, GRIET"
-    },
-    {
-      "when": "2021-22",
-      "what": "Assistant Professor, AIML and CSE, GRIET"
-    },
-    {
-      "when": "2014-21",
-      "what": "Full-Time Research Scholar, JNTUH College of Engineering Hyderabad"
-    },
-    {
-      "when": "2013-14",
-      "what": "Lecturer (Assistant Professor), JNTUH College of Engineering Hyderabad"
-    },
-    {
-      "when": "2012-13",
-      "what": "Assistant Professor, Vivekananda Institute of Technology and Science for Women, Karimnagar"
-    },
-    {
-      "when": "2012",
-      "what": "Assistant Professor, Nigama Engineering College, Karimnagar"
-    }
-  ],
-  "awards": [
-    {
-      "when": "2025",
-      "what": "Research Award, GRIET"
-    },
-    {
-      "when": "2024",
-      "what": "Research Award, GRIET"
-    },
-    {
-      "when": "2024",
-      "what": "Best Young Researcher Award, SAHEI-2024"
-    },
-    {
-      "when": "2023",
-      "what": "Research Award, GRIET"
-    },
-    {
-      "when": "2016-21",
-      "what": "UGC Rajiv Gandhi National Fellowship"
-    },
-    {
-      "when": "2012",
-      "what": "Qualified AP-SET"
-    },
-    {
-      "when": "2009",
-      "what": "Qualified GATE"
-    }
-  ],
-  "talks": [
-    {
-      "when": "2025",
-      "what": "Organized a week-long workshop and hackathon on AI and Cyber Security with IEEE Student Chapter, GRIET"
-    },
-    {
-      "when": "2024",
-      "what": "Python Fundamentals for Machine Learning, Telangana State Police Academy"
-    },
-    {
-      "when": "2023",
-      "what": "Future of AI in Medical Field, ESIC Medical College, Hyderabad"
-    },
-    {
-      "when": "2023",
-      "what": "Python Fundamentals, Telangana State Police Academy"
-    }
-  ],
-  "memberships": [
-    {
-      "when": "Life",
-      "what": "Indian Society for Technical Education (ISTE)"
-    },
-    {
-      "when": "Member",
-      "what": "ICST, CSTA, Internet Society, EAI and IAENG"
-    }
-  ],
-  "stats": [
-    {
-      "value": "",
-      "count": "journals",
-      "label": "Journal papers"
-    },
-    {
-      "value": "",
-      "count": "conferences",
-      "label": "Conference papers"
-    },
-    {
-      "value": "1",
-      "label": "Published patent"
-    },
-    {
-      "value": "14+",
-      "label": "Years in teaching and research"
-    }
-  ],
-  "applied": [
-    {
-      "title": "Diabetic Retinopathy to Glucose Mapping",
-      "text": "Reverse engineering with CNN regression. MAE of 12 mg/dL from retinal images."
-    },
-    {
-      "title": "Brain Tumor Prediction",
-      "text": "Graph neural networks that outperformed baseline CNNs on multimodal MRI data."
-    },
-    {
-      "title": "Stock Market Forecasting",
-      "text": "Temporal convolutional networks with 12% higher directional accuracy than LSTM."
-    },
-    {
-      "title": "Market Demand Forecasting",
-      "text": "Monte Carlo simulation giving probabilistic demand bands for inventory planning."
-    },
-    {
-      "title": "Smart Interaction Unit",
-      "text": "Voice assistant using GenAI, speech-to-text and an LLM. Prototype deployed in the campus smart lab."
-    },
-    {
-      "title": "Video Summarization using VLMs",
-      "text": "Prompt engineering with vision language models. 40% less video storage while preserving key events."
-    },
-    {
-      "title": "Other supervised projects",
-      "text": "Face age prediction, smart attendance, lifestyle impact on face aging, smart tourism, career placement and early disease prediction."
-    }
-  ],
-  "skills": [
-    {
-      "title": "Programming",
-      "text": "Core and Advanced Python, Core Java, R"
-    },
-    {
-      "title": "AI and ML",
-      "text": "Generative AI, VLMs, GNNs, Computer Vision, NLP"
-    },
-    {
-      "title": "Tools",
-      "text": "Jupyter, Spyder, PyCharm, Google Colab, RStudio, Eclipse, VS Code, Git, GitHub"
-    },
-    {
-      "title": "Domains",
-      "text": "Modern web apps, IT project management, smart city, medical industry"
-    },
-    {
-      "title": "Project Management",
-      "text": "Agile, SDLC, risk management, stakeholder communication"
-    },
-    {
-      "title": "Certifications",
-      "text": "Infosys Springboard Project Drona 2025: Generative AI, AI, Machine Learning, Python, Data Science, Smart Skills"
+  "sections": [
+    {
+      "type": "details",
+      "title": "Personal Details",
+      "rows": [
+        [
+          "Full Name",
+          "Dr. Mamidi Kiran Kumar"
+        ],
+        [
+          "Highest Qualification",
+          "Ph.D. in Computer Science and Engineering"
+        ],
+        [
+          "Present Position",
+          "Dean, Advance Academic Center, and Associate Professor, Department of Data Science, GRIET"
+        ],
+        [
+          "Office Address",
+          "Gokaraju Rangaraju Institute of Engineering and Technology (GRIET), Hyderabad, Telangana, India"
+        ],
+        [
+          "E-Mail",
+          "kirankumarmamidi99@gmail.com"
+        ]
+      ],
+      "id": "home"
+    },
+    {
+      "type": "text",
+      "title": "Brief Biography",
+      "paras": [
+        "I am Dean of the Advance Academic Center and Associate Professor of Data Science at GRIET, Hyderabad. I received my Ph.D. in Computer Science and Engineering from JNTU Hyderabad in 2021, with research on localization in Wireless Sensor Networks.",
+        "My work covers WSN localization, applied Machine Learning, Computer Vision, Generative AI and time series forecasting. I supervise 15+ applied projects and have guided student authors to 8+ conference presentations.",
+        "Languages: English, Telugu and Hindi."
+      ],
+      "id": "biography"
+    },
+    {
+      "type": "banner",
+      "title": "Details of Education, Teaching, Research, Training and Administration"
+    },
+    {
+      "type": "table",
+      "title": "Education Qualification",
+      "head": [
+        "Degree",
+        "Year",
+        "University / College"
+      ],
+      "rows": [
+        [
+          "Ph.D. (Computer Science and Engineering)",
+          "2021",
+          "JNTUH College of Engineering Hyderabad"
+        ],
+        [
+          "M.Tech. (Software Engineering)",
+          "2011",
+          "Kakatiya Institute of Technology and Science, Kakatiya University, Warangal"
+        ],
+        [
+          "B.Tech. (Computer Science and Engineering)",
+          "2009",
+          "Mother Theressa College of Engineering and Technology, JNTUH"
+        ],
+        [
+          "Intermediate (M.P.C)",
+          "2005",
+          "A.P.S.W.R.S and Jr. College, Medipally, Jagitial"
+        ],
+        [
+          "SSC",
+          "2003",
+          "A.P.S.W.R.S and Jr. College, Medipally, Jagitial"
+        ]
+      ],
+      "id": "education"
+    },
+    {
+      "type": "table",
+      "title": "Employment Record",
+      "head": [
+        "University / College",
+        "Designation",
+        "Year"
+      ],
+      "rows": [
+        [
+          "GRIET, Hyderabad",
+          "Dean, Advance Academic Center",
+          "26-08-2023 to till date"
+        ],
+        [
+          "GRIET, Hyderabad",
+          "Associate Professor, Data Science",
+          "01-04-2022 to till date"
+        ],
+        [
+          "GRIET, Hyderabad",
+          "Assistant Professor, AIML and CSE",
+          "24-03-2021 to 31-03-2022"
+        ],
+        [
+          "JNTUH College of Engineering Hyderabad",
+          "Research Scholar (Full-Time)",
+          "15-03-2014 to 22-03-2021"
+        ],
+        [
+          "JNTUH College of Engineering Hyderabad",
+          "Lecturer (Assistant Professor)",
+          "01-07-2013 to 14-03-2014"
+        ],
+        [
+          "Vivekananda Institute of Technology and Science for Women, Karimnagar",
+          "Assistant Professor",
+          "02-07-2012 to 30-06-2013"
+        ],
+        [
+          "Nigama Engineering College, Karimnagar",
+          "Assistant Professor",
+          "02-01-2012 to 30-06-2012"
+        ]
+      ],
+      "id": "employment"
+    },
+    {
+      "type": "table",
+      "title": "Membership of Professional Bodies",
+      "head": [
+        "Sl. No",
+        "Professional Body"
+      ],
+      "rows": [
+        [
+          "1",
+          "Life Member, Indian Society for Technical Education (ISTE)"
+        ],
+        [
+          "2",
+          "Institute for Computer Sciences, Social Informatics and Telecommunications Engineering (ICST)"
+        ],
+        [
+          "3",
+          "Computer Science Teachers Association (CSTA)"
+        ],
+        [
+          "4",
+          "Internet Society (ISOC)"
+        ],
+        [
+          "5",
+          "European Alliance for Innovation (EAI)"
+        ],
+        [
+          "6",
+          "International Association of Engineers (IAENG)"
+        ]
+      ],
+      "id": "memberships"
+    },
+    {
+      "type": "details",
+      "title": "Teaching Information",
+      "rows": [
+        [
+          "Total years of teaching experience",
+          "7 Years 11 Months"
+        ],
+        [
+          "Subjects taught / teaching",
+          [
+            "Artificial Intelligence",
+            "Machine Learning with R Programming",
+            "Data Mining and Data Warehousing",
+            "Big Data Analytics",
+            "Computational Statistics",
+            "Python Programming",
+            "Principles of Software Engineering",
+            "IT Project Management",
+            "Industrial IoT",
+            "Modern Web Applications",
+            "Cloud Computing",
+            "Social Networks and Data Analytics",
+            "Distributed Operating Systems",
+            "Operating Systems",
+            "Design and Analysis of Algorithms",
+            "Network Security",
+            "Research Methodology"
+          ]
+        ]
+      ],
+      "id": "teaching"
+    },
+    {
+      "type": "details",
+      "title": "Research Information",
+      "rows": [
+        [
+          "Broad Research Areas",
+          [
+            "Wireless Sensor Networks and IoT",
+            "Machine Learning and Deep Learning",
+            "Generative AI and Computer Vision",
+            "Explainable AI and Graph Neural Networks",
+            "Data Mining"
+          ]
+        ],
+        [
+          "Research experience in years",
+          "7 years"
+        ]
+      ],
+      "id": "research"
+    },
+    {
+      "type": "text",
+      "title": "Doctoral Thesis Work (JNTUH)",
+      "paras": [
+        "\u201cDesign and Development of Area-based Localization Techniques using Angle of Arrival and Received Signal Strength Measures for Wireless Sensor Networks\u201d. Supervisor: Prof. V. Kamakshi Prasad."
+      ],
+      "id": "thesis"
+    },
+    {
+      "type": "list",
+      "title": "Academic Administrative Experience",
+      "items": [
+        "<b>Dean,</b> Advance Academic Center, GRIET, from August 2023 to till date.",
+        "<b>In-charge Head of the Department,</b> AIML Engineering, GRIET, from December 2022 to December 2023.",
+        "<b>2nd Year Academic Coordinator and Mentor Coordinator,</b> GRIET, from July 2024.",
+        "<b>NBA Criteria 3 Coordinator,</b> GRIET, from July 2025.",
+        "<b>Examinations In-charge,</b> Dept. of AIML Engineering, GRIET."
+      ],
+      "id": "administration",
+      "ordered": true
+    },
+    {
+      "type": "list",
+      "title": "Awards and Reward",
+      "items": [
+        "<b>Research Award,</b> GRIET, 2025, 2024 and 2023.",
+        "<b>Best Young Researcher Award,</b> SAHEI-2024, Knowledge Research Academy.",
+        "<b>UGC Rajiv Gandhi National Fellowship,</b> 2016-2021.",
+        "Qualified <b>AP-SET</b> (2012), <b>FET</b> (2011) and <b>GATE</b> (2009)."
+      ],
+      "id": "awards",
+      "ordered": false
+    },
+    {
+      "type": "list",
+      "title": "Working under various committees",
+      "items": [
+        "<b>Member,</b> Program Assessment Committee, GRIET.",
+        "<b>Member,</b> IQAC inspection team, GRIET (2024, 2025).",
+        "<b>In-charge,</b> Fact-Finding Committee, GRIET.",
+        "<b>Member,</b> Discipline Committee, GRIET.",
+        "<b>Member,</b> organizing committees of the ICCII Conference, Dept. of CSE, JNTUH CEH."
+      ],
+      "id": "committees",
+      "ordered": true
+    },
+    {
+      "type": "table",
+      "title": "Summary of Guidance and Publications",
+      "head": [
+        "Particulars",
+        "Number"
+      ],
+      "rows": [
+        [
+          "B.Tech mini projects guided",
+          "14"
+        ],
+        [
+          "B.Tech major projects guided",
+          "6"
+        ],
+        [
+          "International Journals",
+          "8"
+        ],
+        [
+          "International Conferences",
+          "20"
+        ],
+        [
+          "National Conferences",
+          "1"
+        ],
+        [
+          "Book Chapters",
+          "2"
+        ],
+        [
+          "Total publications",
+          "31"
+        ]
+      ],
+      "id": "supervision"
+    },
+    {
+      "type": "details",
+      "title": "Career Development Activities",
+      "rows": [
+        [
+          "Number of Invited talks",
+          "4"
+        ],
+        [
+          "Number of Workshops / FDPs Attended",
+          "20"
+        ],
+        [
+          "Number of Events Conducted",
+          "7"
+        ]
+      ],
+      "id": "career"
+    },
+    {
+      "type": "papers",
+      "title": "Book Chapters",
+      "id": "chapters",
+      "rows": [
+        {
+          "year": "2026",
+          "title": "Explainable Graph Neural Network for Autism Classification: A Comparative Analysis of Connectivity Patterns",
+          "authors": "Samyuktha Pola, Venkata Mallikharjuna Rao, Mamidi Kiran Kumar, Prasad Chetti",
+          "venue": "Book chapter, Springer (Int. Conf. on Computational Intelligence, Data Science, and Digital Transformations)",
+          "url": ""
+        },
+        {
+          "year": "2026",
+          "title": "An Effective AI-Driven Prompting Approach for Video Summarization System using FLAN-T5 Model",
+          "authors": "Ravuri Praneeth Shankar, Mamidi Kiran Kumar, Pinnam Sai Mithun Raj, Prasad Chetti",
+          "venue": "Book chapter, Springer (presented at ANTIC-2025)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Patents",
+      "items": [
+        "<b>System and Method for Distributed Cloud Storage using Decentralized Data Processing and Machine Learning.</b> India, Publication No. 08/2026, 20 February 2026. Role: Contributor."
+      ],
+      "id": "patents",
+      "ordered": true
+    },
+    {
+      "type": "list",
+      "title": "Notable Contributions",
+      "items": [
+        "Designed the GR24 syllabus for Machine Learning with R Programming; contributed to the Data Mining and Analytics (GR24) and Machine Learning (GR22) syllabi.",
+        "Designed and trained 21 technical courses.",
+        "<b>Research Advisor,</b> IGNITE Software Training and Academic Research Institute, USA (2024-2025).",
+        "Mentored teams for Smart India Hackathon 2023 and 2024."
+      ],
+      "id": "contributions",
+      "ordered": true
+    },
+    {
+      "type": "list",
+      "title": "Consultancy Projects",
+      "items": [
+        "<b>Principal Investigator,</b> web application for counting products produced by machinery, Ample Tech Pvt Ltd, Rs. 15 Lakh, 2022-23.",
+        "<b>Co-Principal Investigator,</b> defective part classification using machine learning, Ample Tech Pvt Ltd, Rs. 7.2 Lakh, 2021-22.",
+        "<b>Technical Consultant,</b> Heat Trace Project, Thermopads, 2024-25."
+      ],
+      "id": "consultancy",
+      "ordered": true
+    },
+    {
+      "type": "list",
+      "title": "Applied AI Projects",
+      "items": [
+        "<b>Diabetic Retinopathy to Glucose Mapping:</b> Reverse engineering with CNN regression. MAE of 12 mg/dL from retinal images.",
+        "<b>Brain Tumor Prediction:</b> Graph neural networks that outperformed baseline CNNs on multimodal MRI data.",
+        "<b>Stock Market Forecasting:</b> Temporal convolutional networks with 12% higher directional accuracy than LSTM.",
+        "<b>Market Demand Forecasting:</b> Monte Carlo simulation giving probabilistic demand bands for inventory planning.",
+        "<b>Smart Interaction Unit:</b> Voice assistant using GenAI, speech-to-text and an LLM. Prototype deployed in the campus smart lab.",
+        "<b>Video Summarization using VLMs:</b> Prompt engineering with vision language models. 40% less video storage while preserving key events.",
+        "<b>Other supervised projects:</b> Face age prediction, smart attendance, lifestyle impact on face aging, smart tourism, career placement and early disease prediction."
+      ],
+      "id": "projects",
+      "ordered": true
+    },
+    {
+      "type": "list",
+      "title": "Invited Talks",
+      "items": [
+        "Python Fundamentals for Machine Learning (for Constables, IT), Telangana State Police Academy, Hyderabad, August 2024",
+        "Future of AI in Medical Field, ESIC Medical College, Hyderabad, 9 June 2023",
+        "Python Fundamentals (for Sub Inspectors, IT), Telangana State Police Academy, Hyderabad, February 2023",
+        "Guest lectures on AI and Machine Learning, IGNITE Software Training and Academic Research Institute, USA"
+      ],
+      "id": "talks",
+      "ordered": true
+    },
+    {
+      "type": "list",
+      "title": "Workshops and Events Conducted",
+      "items": [
+        "In-house workshop on Gen AI Technology, Dept. of Data Science, GRIET, 2025 (Coordinator)",
+        "One week workshop cum hackathon on AI and Cyber Security with IEEE Student Chapter and AIMER Society, GRIET, 3-8 April 2025",
+        "AAC Expo 2024 project expo, GRIET, 26 November 2024",
+        "Opulence, college level technical event, GRIET, 22 May 2024",
+        "AAC Expo 2023 project expo, GRIET, 2 December 2023",
+        "Scientific Forestep, hardware-based project competition, GRIET",
+        "Three-day workshop on Happiness through Meditation, GRIET, 16-18 December 2021"
+      ],
+      "id": "conducted",
+      "ordered": true
+    },
+    {
+      "type": "list",
+      "title": "Workshops and Faculty Development Programs attended",
+      "items": [
+        "FDP (International) on Prompt Engineering for Research, SITER Academy, Norway, February 2026",
+        "FDP on Full Stack Development with Agentic AI, GRIET, 5-9 January 2026",
+        "Boot Camp on Academic Content Writing, SkillArbitrage, 11-13 October 2025",
+        "Capacity Building Program on Cybersecurity (Malaviya Mission Teacher Training), IIT Madras, 30 June - 4 July 2025",
+        "FDP on Experiential Learning: Problem and Project-based Approaches, GRIET with GFTDC, 25-27 June 2025",
+        "FDP on Design Thinking, GRIET Innovation Cell and TCS, 23 May 2025",
+        "Workshop on AI and Cyber Security, GRIET with IEEE ES Student Chapter, 3-8 April 2025",
+        "Indo-US Workshop on Harnessing AI for Healthcare Transformation, IIT Hyderabad, 16-18 December 2024",
+        "FDP on DevOps, Dept. of CSE with CodeBeat, 9-13 December 2024",
+        "Conference on AI Frontiers in Bioinformatics (AIFB 2024), JNTUH, 30 May 2024",
+        "FDP on Generative AI and its Applications, Dept. of AIML with Pantech E Learning, 15-20 May 2024",
+        "Boot Camp on Innovation, Design and Entrepreneurship, MoE Innovation Cell and AICTE, 29 April - 3 May 2024",
+        "Artificial Intelligence Internship (online), NIT STEP Surathkal and Pantech Learning, 6 February - 10 March 2023",
+        "Professional Development Programme on Implementation of NEP 2020 for University and College Teachers, IGNOU",
+        "Workshop on Cyber Security and IoT, JNTUH CEH, 15-17 June 2017",
+        "Workshop on Machine Learning on Big Data with Hadoop, IEEE and JNTUH, 26 November 2016",
+        "Course on Wireless Sensor Networks and underlying Characteristics, GIAN and JNTUH CEH, 14-23 July 2016",
+        "Workshop on Emerging Trends in Cloud Computing, JNTUH CEH, 21 December 2015",
+        "FDP on Architectural Design using UML, JNTUH CEH, 28 February 2015",
+        "FDP on Machine Learning, JNTUH CEH"
+      ],
+      "id": "attended",
+      "ordered": true
+    },
+    {
+      "type": "table",
+      "title": "Technical Skills and Certifications",
+      "head": [
+        "Area",
+        "Details"
+      ],
+      "rows": [
+        [
+          "Programming",
+          "Core and Advanced Python, Core Java, R"
+        ],
+        [
+          "AI and ML",
+          "Generative AI, VLMs, GNNs, Computer Vision, NLP"
+        ],
+        [
+          "Tools",
+          "Jupyter, Spyder, PyCharm, Google Colab, RStudio, Eclipse, VS Code, Git, GitHub"
+        ],
+        [
+          "Domains",
+          "Modern web apps, IT project management, smart city, medical industry"
+        ],
+        [
+          "Project Management",
+          "Agile, SDLC, risk management, stakeholder communication"
+        ],
+        [
+          "Certifications",
+          "Infosys Springboard Project Drona 2025: Generative AI, AI, Machine Learning, Python, Data Science, Smart Skills"
+        ]
+      ],
+      "id": "skills"
+    },
+    {
+      "type": "list",
+      "title": "Countries visited",
+      "items": [
+        "<b>Singapore (2019)</b>"
+      ],
+      "id": "countries",
+      "ordered": false
+    },
+    {
+      "type": "banner",
+      "title": "List of Publications",
+      "id": "publications"
+    },
+    {
+      "type": "papers",
+      "title": "International Journals",
+      "id": "journals",
+      "rows": [
+        {
+          "year": "2026",
+          "title": "Interpretable rehabilitation-oriented motion anomaly detection using wearable sensor data",
+          "authors": "Kumar Dorthi, Kiran Kumar Mamidi, Ravi Kanth Kotha, Neelima Bayyapu",
+          "venue": "Scientific Reports (in press)",
+          "url": "https://doi.org/10.1038/s41598-026-67316-0"
+        },
+        {
+          "year": "2024",
+          "title": "Investigation of cyber attacks using post-installation app detection method",
+          "authors": "Kiran Kumar Mamidi, Kireet Muppavaram, Karuna Gotlur, Sudeepthi Govathoti, Khristina Maksudovna Vafaeva, Anil Kumar Saxena, Ammar Hameed Shnain",
+          "venue": "Cogent Engineering 11(1), 2411859",
+          "url": "https://doi.org/10.1080/23311916.2024.2411859"
+        },
+        {
+          "year": "2023",
+          "title": "Investigation of Omnidirectional Vision and Privacy Protection in Omnidirectional Cameras",
+          "authors": "Kireet Muppavaram, Aparna Shivampeta, Sudeepthi Govathoti, Deepthi Kamidi, Kiran Kumar Mamidi, Manyam Thaile",
+          "venue": "SSRG Int. J. of Electronics and Communication Engineering 10(5), 105-116",
+          "url": "https://doi.org/10.14445/23488549/IJECE-V10I5P110"
+        },
+        {
+          "year": "2019",
+          "title": "BDALT: Bilateration and Double Anchor-based Localization Technique for Wireless Sensor Networks using Angle of Arrival (AoA) and Received Signal Strength (RSS): A Hybrid Approach",
+          "authors": "Mamidi Kiran Kumar, V. Kamakshi Prasad",
+          "venue": "Int. J. Engineering and Advanced Technology 8(6), 4126-4135",
+          "url": ""
+        },
+        {
+          "year": "2019",
+          "title": "DALT: Double Anchor-Based Localization Technique for Wireless Sensor Networks Using RSS and AoA Measures",
+          "authors": "Mamidi Kiran Kumar, V. Kamakshi Prasad",
+          "venue": "Int. J. Innovative Technology and Exploring Engineering 8(10), 1862-1869",
+          "url": ""
+        },
+        {
+          "year": "2017",
+          "title": "Index-based Localization Technique for Ad Hoc Sensor Networks",
+          "authors": "Mamidi Kiran Kumar, V. Kamakshi Prasad",
+          "venue": "Int. J. Innovations & Advancement in Computer Science 6(7), 109-119",
+          "url": ""
+        },
+        {
+          "year": "2017",
+          "title": "A New Framework for Effective Processing of WSN Application Generated Big Data",
+          "authors": "Mamidi Kiran Kumar, V. Kamakshi Prasad",
+          "venue": "Int. J. Engineering Technology Science and Research 4(7), 240-245",
+          "url": ""
+        },
+        {
+          "year": "2015",
+          "title": "A survey on driver behavior and prediction models",
+          "authors": "Mamidi Kiran Kumar, V. Kamakshi Prasad",
+          "venue": "Int. J. Computer Science and Information Technologies 6(4), 3328-3333",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "type": "papers",
+      "title": "International Conferences",
+      "id": "conferences",
+      "rows": [
+        {
+          "year": "2025",
+          "title": "Deep transfer learning for diagnosis of brain tumor",
+          "authors": "S. Adepu, D.R. Vavilala, A. Geddhada, S.D. Pasunuru, M.K. Kumar, G. Anvesh, et al.",
+          "venue": "AIP Conference Proceedings 3361(1), 050063",
+          "url": ""
+        },
+        {
+          "year": "2025",
+          "title": "Leveraging environmental sustainability through intelligent learning-based waste sorting",
+          "authors": "G. Karthik, R. Sanu, B. Priya, R. Pemula, M.K. Kumar, S. Sandhya, et al.",
+          "venue": "AIP Conference Proceedings 3361(1), 050046",
+          "url": ""
+        },
+        {
+          "year": "2025",
+          "title": "Enhanced automated word formatter",
+          "authors": "M.K. Kumar, K. Kalyan, A. Aka, S.S. Raya, Y. Subbarayudu, M. Almusawi, et al.",
+          "venue": "AIP Conference Proceedings 3263(1), 150009",
+          "url": ""
+        },
+        {
+          "year": "2025",
+          "title": "Smart parking space detection system",
+          "authors": "M.K. Kumar, A.V. Jampana, S. Jageer, A.S.R. Attemela, L.V. Reddy, Z. Ajzan, et al.",
+          "venue": "AIP Conference Proceedings 3263(1), 140005",
+          "url": ""
+        },
+        {
+          "year": "2025",
+          "title": "Characterization of nanoparticle-reinforced ceramics: A TEM study",
+          "authors": "A. Jain, S.S. Sehgal, T. Gupta, R. Gera, M.K. Kumar",
+          "venue": "AIP Conference Proceedings 3157(1), 120068",
+          "url": ""
+        },
+        {
+          "year": "2025",
+          "title": "Parametric optimization for improved sheet metal forming analysis: FEA approach",
+          "authors": "N. Singh, S.K. Shah, K. Sharma, M.K. Kumar",
+          "venue": "AIP Conference Proceedings 3157(1), 130017",
+          "url": ""
+        },
+        {
+          "year": "2025",
+          "title": "Transformative role of private AI in secondary education",
+          "authors": "R.K. Lingamallu, K. Jangam, N.S.R. Banda, R. Darapogu, L. Kansal, et al.",
+          "venue": "AIP Conference Proceedings 3157(1), 020004",
+          "url": ""
+        },
+        {
+          "year": "2024",
+          "title": "Intelligent drip irrigation: Leveraging embedded systems and sensor networks for real-time monitoring and fault diagnosis",
+          "authors": "N. Kalidas, S. Goshteeswaran, M. Hussain, K.K. Mamidi, S.R. Kondaveeti",
+          "venue": "E3S Web of Conferences 564, 07009",
+          "url": ""
+        },
+        {
+          "year": "2024",
+          "title": "An analysis of the structural and thermal properties of the IC engine piston head with concave and convex shapes",
+          "authors": "A.K.K. Athithan, K. Sivalingam, P.N. Reddy, K.K. Mamidi, M.M. Hassan",
+          "venue": "E3S Web of Conferences 564, 11009",
+          "url": ""
+        },
+        {
+          "year": "2024",
+          "title": "Advancing Aluminum-Based Composite Manufacturing: Leveraging TiO2 Reinforcement through Stir Casting Technique",
+          "authors": "M. Hussein, R. Gundlapalle, M.K. Kumar, S. Lakhanpal, A.K. Parashar, et al.",
+          "venue": "E3S Web of Conferences 507, 01042",
+          "url": ""
+        },
+        {
+          "year": "2024",
+          "title": "Comparative Study Probabilistic Seismic Risk Assessment for Regular and Irregular RCC Buildings",
+          "authors": "P.K. Keer, G. Nijhawan, M.K. Kumar, S. Pahwa, R. Kalra, M.A. Al-Allak, et al.",
+          "venue": "E3S Web of Conferences 552, 01118",
+          "url": ""
+        },
+        {
+          "year": "2024",
+          "title": "An IoT-based animal detection system using an interdisciplinary approach",
+          "authors": "K.K. Mamidi, S.N. Valiveti, G.C. Vutukuri, A.K. Dhuda, H. Alabdeli, et al.",
+          "venue": "E3S Web of Conferences 507, 01041",
+          "url": ""
+        },
+        {
+          "year": "2023",
+          "title": "Automated Brain Tumour Classification using Deep Learning Technique",
+          "authors": "M. Kiran Kumar, D. Sree Naga Sreeja, Samiya Sadiq, D. Manisha, Abhishek Jain, Bhukya Madhu",
+          "venue": "15th Int. Conf. on Materials Processing and Characterization (ICMPC 2023)",
+          "url": ""
+        },
+        {
+          "year": "2023",
+          "title": "Automated Music Genre Classification through Deep Learning Techniques",
+          "authors": "Mamidi Kiran Kumar, K. Sujanasri, B. Neha, G. Akshara, Pinki Chugh, P. Haindavi",
+          "venue": "15th Int. Conf. on Materials Processing and Characterization (ICMPC 2023)",
+          "url": ""
+        },
+        {
+          "year": "2023",
+          "title": "Automatic Number Plate Detection for Motorcyclists Riding Without Helmet",
+          "authors": "Mamidi Kiran Kumar, Chidrala Sanjana, Farha Shireen, Dursheti Harichandana, Meera Sharma, M. Manasa",
+          "venue": "15th Int. Conf. on Materials Processing and Characterization (ICMPC 2023)",
+          "url": "https://www.e3s-conferences.org/articles/e3sconf/abs/2023/67/e3sconf_icmpc2023_01038/e3sconf_icmpc2023_01038.html"
+        },
+        {
+          "year": "2023",
+          "title": "Methods of Ensuring Information Security in BIM",
+          "authors": "Vafaeva Khristina Maksudovna, Gaevskaya Zlata Anatolyevna, Saurav Dixit, Bhivraj Suthar, Shivani Kampani, Mamidi Kiran Kumar, M. Shamila, Ginni Nijhawan, G. Venkata Sai Prasad",
+          "venue": "E3S Web of Conferences 430, 01190",
+          "url": ""
+        },
+        {
+          "year": "2023",
+          "title": "IoT Network Attack Severity Classification",
+          "authors": "Bhukya Madhu, Sanjib Kumar Nayak, Veerender Aerranagula, E. Srinath, Mamidi Kiran Kumar, Jitendra Kumar Gupta",
+          "venue": "E3S Web of Conferences 430, 01152",
+          "url": "https://www.e3s-conferences.org/articles/e3sconf/abs/2023/67/e3sconf_icmpc2023_01152/e3sconf_icmpc2023_01152.html"
+        },
+        {
+          "year": "2021",
+          "title": "TASLT: Triangular Area Segmentation based Localization Technique for Wireless Sensor Networks using RSSI and AoA Measures: A New Approach",
+          "authors": "Mamidi Kiran Kumar, V. Kamakshi Prasad",
+          "venue": "18th IEEE Int. Conf. on Mobile Ad Hoc and Smart Systems (MASS 2021)",
+          "url": ""
+        },
+        {
+          "year": "2019",
+          "title": "ALTAR: Area-based Localization Techniques using AoA and RSS measures for Wireless Sensor Networks",
+          "authors": "Mamidi Kiran Kumar, V. Kamakshi Prasad",
+          "venue": "3rd IEEE Int. Conf. on Contemporary Computing and Informatics (IC3I), Singapore, 160-168",
+          "url": ""
+        },
+        {
+          "year": "2014",
+          "title": "A New Computing System with Particle Communication and Optical Computing",
+          "authors": "Ch. Shilpa Chakra, Raghavendra Shankaramanchi, Mamidi Kiran Kumar, V. Kamakshi Prasad",
+          "venue": "1st Int. Conf. on Rough Sets and Knowledge Technologies (ICRSKT 2014), Elsevier, 100-103",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "type": "papers",
+      "title": "National Conferences",
+      "id": "national",
+      "rows": [
+        {
+          "year": "2020",
+          "title": "Integrated Wireless Sensor Technologies for Agriculture Crop Monitoring",
+          "authors": "Mamidi Kiran Kumar, Perumala Mukesh",
+          "venue": "National Conf. on Geospatial Technologies in Agriculture, ICAR-NAARM (poster)",
+          "url": ""
+        }
+      ]
     }
   ]
 };
