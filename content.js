@@ -303,7 +303,7 @@ const SITE = {
       "rows": [
         [
           "Total years of teaching experience",
-          "7 Years 11 Months"
+          "14 Years 11 Months"
         ],
         [
           "Subjects taught / teaching",
