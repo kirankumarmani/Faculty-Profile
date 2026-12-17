@@ -66,6 +66,10 @@ const SITE = {
         [
           "Applied AI",
           "projects"
+        ],
+        [
+          "Guided Projects",
+          "guided"
         ]
       ]
     ],
@@ -387,11 +391,11 @@ const SITE = {
       "rows": [
         [
           "B.Tech mini projects guided",
-          "14"
+          "22"
         ],
         [
           "B.Tech major projects guided",
-          "6"
+          "14"
         ],
         [
           "International Journals",
@@ -829,6 +833,309 @@ const SITE = {
           "venue": "National Conf. on Geospatial Technologies in Agriculture, ICAR-NAARM (poster)",
           "url": ""
         }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Projects Supervised / Guided at GRIET",
+      "id": "guided",
+      "head": [
+        "Sl No",
+        "Title of the Project",
+        "Domain / Area",
+        "Type of Project",
+        "Students' Branch",
+        "AY"
+      ],
+      "rows": [
+        [
+          "1",
+          "Emotion aware game recommendation and progress monitoring system for children with autism spectrum disorder using AI",
+          "Health",
+          "Mini Project",
+          "CSBS",
+          "2026-2027"
+        ],
+        [
+          "2",
+          "Detection of Heart Disease and Diabetes using Knowledge Graph and LSTM",
+          "Health",
+          "Major Project (P1)",
+          "CSBS",
+          "2025-2026"
+        ],
+        [
+          "3",
+          "Urban heat resilient simulator: A spatio temporal Digital Twin for Heat Risk Mitigation",
+          "Smart Cities",
+          "Major Project (P2)",
+          "DS",
+          "2025-2026"
+        ],
+        [
+          "4",
+          "Spatio Temporal Graph neural network for road accident risk prediction",
+          "Smart Cities",
+          "Major Project (P2)",
+          "DS",
+          "2025-2026"
+        ],
+        [
+          "5",
+          "AIOT women safety system",
+          "Social Security",
+          "Mini Project",
+          "DS",
+          "2025-2026"
+        ],
+        [
+          "6",
+          "Context Aware Face Aging Simulation system for future well being using StyleGAN and Diffusion Models: A new Approach",
+          "GenAI",
+          "Major Project (P1)",
+          "DS",
+          "2025-2026"
+        ],
+        [
+          "7",
+          "Detection of malnutrition in children using deep learning with anthropometric data fusion",
+          "Health",
+          "Major Project (P1)",
+          "DS",
+          "2025-2026"
+        ],
+        [
+          "8",
+          "UPI Transaction based fraud detection system using Generative AI and Machine Learning Techniques",
+          "Finance",
+          "Mini Project",
+          "DS",
+          "2025-2026"
+        ],
+        [
+          "9",
+          "Diabetes Severity Prediction using Retinal Fundus Images",
+          "Health",
+          "Mini Project",
+          "DS",
+          "2025-2026"
+        ],
+        [
+          "10",
+          "ESG Sentiment Analysis and Stock Trend Prediction System",
+          "Finance",
+          "Mini Project",
+          "DS",
+          "2025-2026"
+        ],
+        [
+          "11",
+          "Deep learning based CapsNet Framework for Breast Cancer Detection using Mammography",
+          "Health",
+          "Mini Project",
+          "CSBS",
+          "2025-2026"
+        ],
+        [
+          "12",
+          "Demand Forecasting and Inventory Optimization using Machine Learning",
+          "Business",
+          "Mini Project",
+          "CSBS",
+          "2024-2025"
+        ],
+        [
+          "13",
+          "A Smart Assistance Ssystem for the visually impaired people using internet of things and machine learning",
+          "IoT",
+          "Major Project (P2)",
+          "CSBS",
+          "2024-2025"
+        ],
+        [
+          "14",
+          "Quantifying land usage and urban expansion in Telangana state using Generative AI and Deep Learning Techniques",
+          "Smart Cities",
+          "Mini Project",
+          "DS",
+          "2024-2025"
+        ],
+        [
+          "15",
+          "Video Transcript summarization using large language models",
+          "GenAI",
+          "Mini Project",
+          "DS",
+          "2024-2025"
+        ],
+        [
+          "16",
+          "Endometrial cancer detection system using Generative AI and Machine Learning Techniques",
+          "Health",
+          "Major Project (P2)",
+          "CSBS",
+          "2024-2025"
+        ],
+        [
+          "17",
+          "IoT based Footwear Ssystem for Women Safety",
+          "Social Security",
+          "Major Project (P2)",
+          "DS",
+          "2024-2025"
+        ],
+        [
+          "18",
+          "Traffic signal violation detection and enforcement system utilizing advance image processing for enhanced urban mobility and regulatory compliance",
+          "Smart Cities",
+          "Major Project (P1)",
+          "DS",
+          "2024-2025"
+        ],
+        [
+          "19",
+          "Flood prediction in India using Machine Learning Approach",
+          "Environment",
+          "Major Project (P1)",
+          "DS",
+          "2024-2025"
+        ],
+        [
+          "20",
+          "Smart Investment Planner using Machine Learning",
+          "Finance",
+          "Mini Project",
+          "DS",
+          "2024-2025"
+        ],
+        [
+          "21",
+          "Brain Tumour Classification using deep learning techniques",
+          "Health",
+          "Mini Project",
+          "DS",
+          "2024-2025"
+        ],
+        [
+          "22",
+          "GRIET smart attendance system using face recognition system",
+          "Deep Learning",
+          "Mini Project",
+          "DS",
+          "2023-2024"
+        ],
+        [
+          "23",
+          "Cross Age Face Recognition using Machine Learning and Generative AI",
+          "Social Security",
+          "Mini Project",
+          "DS",
+          "2023-2024"
+        ],
+        [
+          "24",
+          "Emotion Enhanced video conference for intuitive virtual interactions",
+          "Technology",
+          "Major Project (P2)",
+          "CSBS",
+          "2023-2024"
+        ],
+        [
+          "25",
+          "An IoT based animal detection system",
+          "Social Security",
+          "Mini Project",
+          "CSBS",
+          "2023-2024"
+        ],
+        [
+          "26",
+          "Automatic Number Plate detection for motorcyclists riding without helmet",
+          "Smart Cities",
+          "Mini Project",
+          "DS",
+          "2023-2024"
+        ],
+        [
+          "27",
+          "Automated Word Formatter",
+          "Technology",
+          "Major Project (P1)",
+          "DS",
+          "2023-2024"
+        ],
+        [
+          "28",
+          "Ransomware Detection using Explainable AI",
+          "Cyber Security",
+          "Mini Project",
+          "DS",
+          "2023-2024"
+        ],
+        [
+          "29",
+          "Employee Attrition Prediction using Machine Learning",
+          "Business",
+          "Mini Project",
+          "CSBS",
+          "2023-2024"
+        ],
+        [
+          "30",
+          "Smart parking space detection system using deep learning",
+          "Smart Cities",
+          "Major Project (P2)",
+          "DS",
+          "2023-2024"
+        ],
+        [
+          "31",
+          "Emotion enhanced communication software for enriching virtual interactions",
+          "Technology",
+          "Major Project (P1)",
+          "CSBS",
+          "2022-2023"
+        ],
+        [
+          "32",
+          "Music Genre Classification using Deep Learning",
+          "Technology",
+          "Mini Project",
+          "DS",
+          "2022-2023"
+        ],
+        [
+          "33",
+          "Smart Gardening using IoT",
+          "Environment",
+          "Mini Project",
+          "CSBS",
+          "2022-2023"
+        ],
+        [
+          "34",
+          "Smart Helmet based accident detection and notification system for two wheeler motorcycles",
+          "Smart Cities",
+          "Mini Project",
+          "CSBS",
+          "2022-2023"
+        ],
+        [
+          "35",
+          "Document to Audio Converter",
+          "Technology",
+          "Mini Project",
+          "CSE",
+          "2021-2022"
+        ],
+        [
+          "36",
+          "Covid-19 World vaccination progress",
+          "Health",
+          "Mini Project",
+          "CSE",
+          "2021-2022"
+        ]
       ]
     }
   ]
