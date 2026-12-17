@@ -143,7 +143,7 @@ const SITE = {
         ],
         [
           "E-Mail",
-          "kirankumarmamidi99@gmail.com"
+          "mamidikiran.griet.ac.in"
         ]
       ],
       "id": "home"
