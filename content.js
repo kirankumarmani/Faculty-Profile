@@ -6,7 +6,7 @@ const SITE = {
   "university": "Gokaraju Rangaraju Institute of Engineering and Technology (GRIET), Hyderabad",
   "photo": "photo.jpg",
   "cv": "",
-  "email": "kirankumarmamidi99@gmail.com",
+  "email": "kirankumar1610@grietcollege.com",
   "links": [
     {
       "label": "Google Scholar",
